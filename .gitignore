@@ -74,3 +74,6 @@ Thumbs.db
 .vscode/
 .idea/
 *.iml
+
+# Database Backup Artifacts
+database/backups/

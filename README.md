@@ -19,8 +19,8 @@ EduSmart adalah platform pembelajaran digital terintegrasi untuk **Admin Sekolah
 - Windows 11 64-bit / Linux / macOS
 - PHP >= 8.2 (teruji pada 8.5.3 dengan ekstensi `pdo_pgsql`, `pgsql`, `openssl`, `curl`, `mbstring`, `fileinfo`)
 - Composer >= 2.x
-- Flutter SDK >= 3.x & Dart >= 3.x (Android SDK untuk build Android)
-- Python >= 3.11 (catatan: cek kompatibilitas library ML pada Python 3.14)
+- Flutter SDK >= 3.x & Dart >= 3.x (teruji pada Flutter 3.44.3 / Dart 3.12.2 / Android SDK 36.1)
+- Python >= 3.11 (teruji pada Python 3.14.0 dengan `torch 2.15`, `onnxruntime 1.32`, `opencv-python-headless`, `google-genai`, `psycopg`)
 - Git
 
 ---
@@ -64,7 +64,7 @@ Uji health endpoint: `GET http://127.0.0.1:8000/api/v1/health`
 ```powershell
 cd admin_dashboard
 copy .env.example .env
-php -S 127.0.0.1:8080 -t public
+php -S 127.0.0.1:8080 -t .
 ```
 Buka di browser: `http://127.0.0.1:8080`
 
@@ -88,3 +88,15 @@ flutter test
 flutter run --dart-define=API_BASE_URL=http://10.0.2.2:8000/api/v1
 ```
 *(Gunakan `10.0.2.2` pada Android Emulator untuk mengakses `127.0.0.1` host.)*
+
+---
+
+## Dokumentasi Operasional, QA, & Panduan
+
+- **Panduan Deployment & Backup Produksi:** `documentation/DEPLOYMENT_GUIDE.md`
+- **Panduan Pengguna (Admin, Guru, Siswa):** `documentation/USER_GUIDE.md`
+- **Kontrak API (CP-03 s.d. CP-07):** `documentation/API_CONTRACT_CP03.md`, `API_CONTRACT_CP04.md`, `API_CONTRACT_CP06.md`, `API_CONTRACT_CP07.md`
+- **Evaluasi Dataset & Model AI:** `documentation/AI_DATASET_AND_EVALUATION.md`
+- **Laporan QA (CP-09):** `documentation/QA_REPORT_CP09.md`
+- **Checklist Rilis (CP-10):** `documentation/RELEASE_CHECKLIST_CP10.md`
+- **Script Backup DB:** `php database/backup_export.php` (output ke `database/backups/` yang di-ignore Git)

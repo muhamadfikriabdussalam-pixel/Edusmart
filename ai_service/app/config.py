@@ -19,8 +19,8 @@ class Settings:
     embedding_model: str = os.getenv("EMBEDDING_MODEL", "gemini-embedding-001")
 
     ecolens_confidence_threshold: float = float(os.getenv("ECOLENS_CONFIDENCE_THRESHOLD", "0.55"))
-    face_match_threshold: float = float(os.getenv("FACE_MATCH_THRESHOLD", "0.45"))
-    face_uncertain_threshold: float = float(os.getenv("FACE_UNCERTAIN_THRESHOLD", "0.35"))
+    face_match_threshold: float = float(os.getenv("FACE_MATCH_THRESHOLD", "0.60"))
+    face_uncertain_threshold: float = float(os.getenv("FACE_UNCERTAIN_THRESHOLD", "0.50"))
 
     db_host: str = os.getenv("DB_HOST", "")
     db_port: int = int(os.getenv("DB_PORT", "5432"))
