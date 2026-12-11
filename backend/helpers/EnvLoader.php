@@ -45,11 +45,14 @@ final class EnvLoader
                 $value = substr($value, 1, -1);
             }
 
+            $procVal = getenv($key);
+            $effective = ($procVal !== false && $procVal !== '') ? $procVal : $value;
+
             if (!array_key_exists($key, $_ENV)) {
-                $_ENV[$key] = $value;
+                $_ENV[$key] = $effective;
             }
             if (!array_key_exists($key, $_SERVER)) {
-                $_SERVER[$key] = $value;
+                $_SERVER[$key] = $effective;
             }
         }
     }

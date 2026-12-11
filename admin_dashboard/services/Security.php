@@ -34,8 +34,10 @@ function loadEnvFile(string $filePath): void
         ) {
             $val = substr($val, 1, -1);
         }
+        $procVal = getenv($key);
+        $effective = ($procVal !== false && $procVal !== '') ? $procVal : $val;
         if ($key !== '' && !array_key_exists($key, $_ENV)) {
-            $_ENV[$key] = $val;
+            $_ENV[$key] = $effective;
         }
     }
 }

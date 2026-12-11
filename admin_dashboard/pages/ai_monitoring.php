@@ -87,7 +87,7 @@ $models = $modelsRes['ok'] ? ($modelsRes['data'] ?? []) : ($ai['models'] ?? []);
 <div class="card">
     <div class="card-header"><h2 class="card-title">Manajemen Knowledge Base (Curated Sources &amp; Vector Indexing)</h2></div>
     <form method="post" action="/?page=ai-monitoring" style="margin-bottom: 1.5rem;">
-        <input type="hidden" name="csrf_token" value="<?= e(getCsrfToken()) ?>">
+        <?= csrfField() ?>
         <input type="hidden" name="action" value="create_kb">
         <div class="grid-2">
             <div class="form-group">
@@ -134,7 +134,7 @@ $models = $modelsRes['ok'] ? ($modelsRes['data'] ?? []) : ($ai['models'] ?? []);
                     <td style="white-space: nowrap;">
                         <?php if ($doc['validation_status'] !== 'approved'): ?>
                         <form method="post" action="/?page=ai-monitoring" style="display:inline;">
-                            <input type="hidden" name="csrf_token" value="<?= e(getCsrfToken()) ?>">
+                            <?= csrfField() ?>
                             <input type="hidden" name="action" value="update_kb_status">
                             <input type="hidden" name="document_id" value="<?= e($doc['id']) ?>">
                             <input type="hidden" name="validation_status" value="approved">
@@ -143,7 +143,7 @@ $models = $modelsRes['ok'] ? ($modelsRes['data'] ?? []) : ($ai['models'] ?? []);
                         <?php endif; ?>
                         <?php if ($doc['validation_status'] === 'approved'): ?>
                         <form method="post" action="/?page=ai-monitoring" style="display:inline;">
-                            <input type="hidden" name="csrf_token" value="<?= e(getCsrfToken()) ?>">
+                            <?= csrfField() ?>
                             <input type="hidden" name="action" value="index_kb">
                             <input type="hidden" name="document_id" value="<?= e($doc['id']) ?>">
                             <button type="submit" class="btn btn-sm btn-secondary">Index pgvector</button>
@@ -176,14 +176,14 @@ $models = $modelsRes['ok'] ? ($modelsRes['data'] ?? []) : ($ai['models'] ?? []);
                         <td style="white-space: nowrap;">
                             <?php if (($fb['review_status'] ?? '') === 'pending'): ?>
                             <form method="post" action="/?page=ai-monitoring" style="display:inline;">
-                                <input type="hidden" name="csrf_token" value="<?= e(getCsrfToken()) ?>">
+                                <?= csrfField() ?>
                                 <input type="hidden" name="action" value="review_feedback">
                                 <input type="hidden" name="feedback_id" value="<?= e($fb['id']) ?>">
                                 <input type="hidden" name="review_status" value="approved">
                                 <button type="submit" class="btn btn-sm btn-primary">Setujui</button>
                             </form>
                             <form method="post" action="/?page=ai-monitoring" style="display:inline;">
-                                <input type="hidden" name="csrf_token" value="<?= e(getCsrfToken()) ?>">
+                                <?= csrfField() ?>
                                 <input type="hidden" name="action" value="review_feedback">
                                 <input type="hidden" name="feedback_id" value="<?= e($fb['id']) ?>">
                                 <input type="hidden" name="review_status" value="rejected">
@@ -221,7 +221,7 @@ $models = $modelsRes['ok'] ? ($modelsRes['data'] ?? []) : ($ai['models'] ?? []);
                         <td style="white-space: nowrap;">
                             <?php if (($m['deployment_status'] ?? '') !== 'active'): ?>
                             <form method="post" action="/?page=ai-monitoring" style="display:inline;">
-                                <input type="hidden" name="csrf_token" value="<?= e(getCsrfToken()) ?>">
+                                <?= csrfField() ?>
                                 <input type="hidden" name="action" value="update_model_status">
                                 <input type="hidden" name="model_id" value="<?= e($m['id']) ?>">
                                 <input type="hidden" name="deployment_status" value="active">

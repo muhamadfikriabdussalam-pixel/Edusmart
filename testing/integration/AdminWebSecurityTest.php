@@ -34,6 +34,7 @@ final class AdminWebSecurityTest extends TestCase
             $this->assertStringNotContainsString('SUPABASE_SERVICE_ROLE_KEY', $content);
             $this->assertStringNotContainsString('localStorage.setItem', $content);
             $this->assertStringNotContainsString('sessionStorage.setItem', $content);
+            $this->assertStringNotContainsString('getCsrfToken(', $content);
         }
     }
 }
