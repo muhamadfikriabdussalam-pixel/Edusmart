@@ -1,0 +1,20 @@
+# Core AI Service Web Framework & Utilities (CP-01)
+fastapi>=0.115.0
+uvicorn>=0.32.0
+pydantic>=2.10.0
+python-dotenv>=1.0.1
+httpx>=0.28.0
+pytest>=8.3.0
+python-multipart>=0.0.9
+
+# Computer Vision, ML & Vector RAG (CP-07 - Python 3.14 verified)
+numpy>=2.0.0
+pillow>=11.0.0
+scikit-learn>=1.6.0
+onnxruntime>=1.20.0
+opencv-python-headless>=4.10.0
+torch>=2.6.0
+torchvision>=0.21.0
+huggingface-hub>=0.27.0
+psycopg[binary]>=3.2.0
+google-genai>=1.0.0

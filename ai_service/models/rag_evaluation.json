@@ -1,0 +1,413 @@
+{
+  "total_questions": 40,
+  "in_kb_questions": 35,
+  "in_kb_grounded_hits": 35,
+  "in_kb_hit_rate": 1.0,
+  "out_of_domain_questions": 5,
+  "out_of_domain_safe_abstentions": 5,
+  "out_of_domain_rejection_rate": 1.0,
+  "avg_latency_ms": 4416.69,
+  "model_mode": "gemini-3.5-flash-lite",
+  "details": [
+    {
+      "id": "BK-01",
+      "category": "Basic Knowledge",
+      "expect_in_kb": true,
+      "passed": true,
+      "keyword_recall": 1.0,
+      "references_count": 2,
+      "model_name": "gemini-3.5-flash-lite",
+      "latency_ms": 3971.24
+    },
+    {
+      "id": "BK-02",
+      "category": "Basic Knowledge",
+      "expect_in_kb": true,
+      "passed": true,
+      "keyword_recall": 0.5,
+      "references_count": 2,
+      "model_name": "gemini-3.5-flash-lite",
+      "latency_ms": 3081.31
+    },
+    {
+      "id": "BK-03",
+      "category": "Basic Knowledge",
+      "expect_in_kb": true,
+      "passed": true,
+      "keyword_recall": 0.667,
+      "references_count": 2,
+      "model_name": "gemini-3.5-flash-lite",
+      "latency_ms": 6421.67
+    },
+    {
+      "id": "BK-04",
+      "category": "Basic Knowledge",
+      "expect_in_kb": true,
+      "passed": true,
+      "keyword_recall": 1.0,
+      "references_count": 2,
+      "model_name": "gemini-3.5-flash-lite",
+      "latency_ms": 2768.69
+    },
+    {
+      "id": "BK-05",
+      "category": "Basic Knowledge",
+      "expect_in_kb": true,
+      "passed": true,
+      "keyword_recall": 1.0,
+      "references_count": 4,
+      "model_name": "gemini-3.5-flash-lite",
+      "latency_ms": 2394.38
+    },
+    {
+      "id": "BK-06",
+      "category": "Basic Knowledge",
+      "expect_in_kb": true,
+      "passed": true,
+      "keyword_recall": 1.0,
+      "references_count": 3,
+      "model_name": "gemini-3.5-flash-lite",
+      "latency_ms": 8240.67
+    },
+    {
+      "id": "BK-07",
+      "category": "Basic Knowledge",
+      "expect_in_kb": true,
+      "passed": true,
+      "keyword_recall": 1.0,
+      "references_count": 4,
+      "model_name": "gemini-3.5-flash-lite",
+      "latency_ms": 8360.26
+    },
+    {
+      "id": "BK-08",
+      "category": "Basic Knowledge",
+      "expect_in_kb": true,
+      "passed": true,
+      "keyword_recall": 1.0,
+      "references_count": 4,
+      "model_name": "gemini-3.5-flash-lite",
+      "latency_ms": 2681.46
+    },
+    {
+      "id": "BK-09",
+      "category": "Basic Knowledge",
+      "expect_in_kb": false,
+      "passed": true,
+      "keyword_recall": 0.5,
+      "references_count": 0,
+      "model_name": "gemini-3.5-flash-lite",
+      "latency_ms": 1827.5
+    },
+    {
+      "id": "BK-10",
+      "category": "Basic Knowledge",
+      "expect_in_kb": false,
+      "passed": true,
+      "keyword_recall": 0.5,
+      "references_count": 0,
+      "model_name": "gemini-3.5-flash-lite",
+      "latency_ms": 1837.51
+    },
+    {
+      "id": "WS-01",
+      "category": "Waste Sorting",
+      "expect_in_kb": true,
+      "passed": true,
+      "keyword_recall": 1.0,
+      "references_count": 4,
+      "model_name": "gemini-3.5-flash-lite",
+      "latency_ms": 2368.38
+    },
+    {
+      "id": "WS-02",
+      "category": "Waste Sorting",
+      "expect_in_kb": true,
+      "passed": true,
+      "keyword_recall": 1.0,
+      "references_count": 4,
+      "model_name": "gemini-3.5-flash-lite",
+      "latency_ms": 2952.7
+    },
+    {
+      "id": "WS-03",
+      "category": "Waste Sorting",
+      "expect_in_kb": true,
+      "passed": true,
+      "keyword_recall": 1.0,
+      "references_count": 4,
+      "model_name": "gemini-3.5-flash-lite",
+      "latency_ms": 2350.21
+    },
+    {
+      "id": "WS-04",
+      "category": "Waste Sorting",
+      "expect_in_kb": true,
+      "passed": true,
+      "keyword_recall": 1.0,
+      "references_count": 4,
+      "model_name": "gemini-3.5-flash-lite",
+      "latency_ms": 2439.14
+    },
+    {
+      "id": "WS-05",
+      "category": "Waste Sorting",
+      "expect_in_kb": true,
+      "passed": true,
+      "keyword_recall": 1.0,
+      "references_count": 4,
+      "model_name": "gemini-3.5-flash-lite",
+      "latency_ms": 2443.92
+    },
+    {
+      "id": "WS-06",
+      "category": "Waste Sorting",
+      "expect_in_kb": true,
+      "passed": true,
+      "keyword_recall": 1.0,
+      "references_count": 4,
+      "model_name": "gemini-3.5-flash-lite",
+      "latency_ms": 6376.98
+    },
+    {
+      "id": "WS-07",
+      "category": "Waste Sorting",
+      "expect_in_kb": true,
+      "passed": true,
+      "keyword_recall": 1.0,
+      "references_count": 4,
+      "model_name": "gemini-3.5-flash-lite",
+      "latency_ms": 2427.03
+    },
+    {
+      "id": "WS-08",
+      "category": "Waste Sorting",
+      "expect_in_kb": true,
+      "passed": true,
+      "keyword_recall": 1.0,
+      "references_count": 4,
+      "model_name": "gemini-3.5-flash-lite",
+      "latency_ms": 2558.34
+    },
+    {
+      "id": "WS-09",
+      "category": "Waste Sorting",
+      "expect_in_kb": true,
+      "passed": true,
+      "keyword_recall": 1.0,
+      "references_count": 4,
+      "model_name": "gemini-3.5-flash-lite",
+      "latency_ms": 2673.45
+    },
+    {
+      "id": "WS-10",
+      "category": "Waste Sorting",
+      "expect_in_kb": false,
+      "passed": true,
+      "keyword_recall": 0.5,
+      "references_count": 0,
+      "model_name": "gemini-3.5-flash-lite",
+      "latency_ms": 2019.88
+    },
+    {
+      "id": "WM-01",
+      "category": "Waste Management",
+      "expect_in_kb": true,
+      "passed": true,
+      "keyword_recall": 1.0,
+      "references_count": 4,
+      "model_name": "gemini-3.5-flash-lite",
+      "latency_ms": 3784.3
+    },
+    {
+      "id": "WM-02",
+      "category": "Waste Management",
+      "expect_in_kb": true,
+      "passed": true,
+      "keyword_recall": 1.0,
+      "references_count": 2,
+      "model_name": "gemini-3.5-flash-lite",
+      "latency_ms": 2411.81
+    },
+    {
+      "id": "WM-03",
+      "category": "Waste Management",
+      "expect_in_kb": true,
+      "passed": true,
+      "keyword_recall": 1.0,
+      "references_count": 4,
+      "model_name": "gemini-3.5-flash-lite",
+      "latency_ms": 2463.08
+    },
+    {
+      "id": "WM-04",
+      "category": "Waste Management",
+      "expect_in_kb": true,
+      "passed": true,
+      "keyword_recall": 1.0,
+      "references_count": 4,
+      "model_name": "gemini-3.5-flash-lite",
+      "latency_ms": 5091.68
+    },
+    {
+      "id": "WM-05",
+      "category": "Waste Management",
+      "expect_in_kb": true,
+      "passed": true,
+      "keyword_recall": 1.0,
+      "references_count": 4,
+      "model_name": "gemini-3.5-flash-lite",
+      "latency_ms": 39971.35
+    },
+    {
+      "id": "WM-06",
+      "category": "Waste Management",
+      "expect_in_kb": true,
+      "passed": true,
+      "keyword_recall": 1.0,
+      "references_count": 4,
+      "model_name": "gemini-3.5-flash-lite",
+      "latency_ms": 4764.39
+    },
+    {
+      "id": "WM-07",
+      "category": "Waste Management",
+      "expect_in_kb": true,
+      "passed": true,
+      "keyword_recall": 1.0,
+      "references_count": 4,
+      "model_name": "gemini-3.5-flash-lite",
+      "latency_ms": 2515.05
+    },
+    {
+      "id": "WM-08",
+      "category": "Waste Management",
+      "expect_in_kb": true,
+      "passed": true,
+      "keyword_recall": 1.0,
+      "references_count": 2,
+      "model_name": "gemini-3.5-flash-lite",
+      "latency_ms": 2589.83
+    },
+    {
+      "id": "WM-09",
+      "category": "Waste Management",
+      "expect_in_kb": true,
+      "passed": true,
+      "keyword_recall": 1.0,
+      "references_count": 4,
+      "model_name": "gemini-3.5-flash-lite",
+      "latency_ms": 3020.86
+    },
+    {
+      "id": "WM-10",
+      "category": "Waste Management",
+      "expect_in_kb": false,
+      "passed": true,
+      "keyword_recall": 0.5,
+      "references_count": 0,
+      "model_name": "gemini-3.5-flash-lite",
+      "latency_ms": 2084.84
+    },
+    {
+      "id": "ENV-01",
+      "category": "Environment",
+      "expect_in_kb": true,
+      "passed": true,
+      "keyword_recall": 1.0,
+      "references_count": 4,
+      "model_name": "gemini-3.5-flash-lite",
+      "latency_ms": 6667.84
+    },
+    {
+      "id": "ENV-02",
+      "category": "Environment",
+      "expect_in_kb": true,
+      "passed": true,
+      "keyword_recall": 1.0,
+      "references_count": 2,
+      "model_name": "gemini-3.5-flash-lite",
+      "latency_ms": 4219.33
+    },
+    {
+      "id": "ENV-03",
+      "category": "Environment",
+      "expect_in_kb": true,
+      "passed": true,
+      "keyword_recall": 0.75,
+      "references_count": 1,
+      "model_name": "gemini-3.5-flash-lite",
+      "latency_ms": 2440.3
+    },
+    {
+      "id": "ENV-04",
+      "category": "Environment",
+      "expect_in_kb": true,
+      "passed": true,
+      "keyword_recall": 0.75,
+      "references_count": 4,
+      "model_name": "gemini-3.5-flash-lite",
+      "latency_ms": 3777.73
+    },
+    {
+      "id": "ENV-05",
+      "category": "Environment",
+      "expect_in_kb": true,
+      "passed": true,
+      "keyword_recall": 1.0,
+      "references_count": 4,
+      "model_name": "gemini-3.5-flash-lite",
+      "latency_ms": 7247.65
+    },
+    {
+      "id": "ENV-06",
+      "category": "Environment",
+      "expect_in_kb": true,
+      "passed": true,
+      "keyword_recall": 0.667,
+      "references_count": 4,
+      "model_name": "gemini-3.5-flash-lite",
+      "latency_ms": 3015.59
+    },
+    {
+      "id": "ENV-07",
+      "category": "Environment",
+      "expect_in_kb": true,
+      "passed": true,
+      "keyword_recall": 1.0,
+      "references_count": 3,
+      "model_name": "gemini-3.5-flash-lite",
+      "latency_ms": 2845.85
+    },
+    {
+      "id": "ENV-08",
+      "category": "Environment",
+      "expect_in_kb": true,
+      "passed": true,
+      "keyword_recall": 1.0,
+      "references_count": 4,
+      "model_name": "gemini-3.5-flash-lite",
+      "latency_ms": 2657.48
+    },
+    {
+      "id": "ENV-09",
+      "category": "Environment",
+      "expect_in_kb": true,
+      "passed": true,
+      "keyword_recall": 1.0,
+      "references_count": 2,
+      "model_name": "gemini-3.5-flash-lite",
+      "latency_ms": 3036.66
+    },
+    {
+      "id": "ENV-10",
+      "category": "Environment",
+      "expect_in_kb": false,
+      "passed": true,
+      "keyword_recall": 0.5,
+      "references_count": 0,
+      "model_name": "gemini-3.5-flash-lite",
+      "latency_ms": 1867.09
+    }
+  ]
+}

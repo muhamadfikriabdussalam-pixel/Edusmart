@@ -1,0 +1,231 @@
+{
+  "module_name": "ecolens",
+  "model_name": "EcoLens MobileNetV2",
+  "model_version": "1.0.0-mobilenetv2-trashnet",
+  "architecture": "MobileNetV2 Transfer Learning (PyTorch 2.15)",
+  "device": "cpu",
+  "dataset_version": "1.0-trashnet-resized-dedup",
+  "dataset_source": "https://github.com/garythung/trashnet",
+  "dataset_license": "MIT License",
+  "classes": [
+    "cardboard",
+    "glass",
+    "metal",
+    "paper",
+    "plastic",
+    "trash"
+  ],
+  "split_counts": {
+    "train": 1767,
+    "val": 378,
+    "test": 379
+  },
+  "training_config": {
+    "epochs": 8,
+    "batch_size": 32,
+    "learning_rate": 0.0003,
+    "optimizer": "AdamW",
+    "fine_tuned_from_block": 10
+  },
+  "preprocessing_config": {
+    "input_size": [
+      224,
+      224
+    ],
+    "color_space": "RGB",
+    "mean": [
+      0.48500001430511475,
+      0.4560000002384186,
+      0.4059999883174896
+    ],
+    "std": [
+      0.2290000021457672,
+      0.2240000069141388,
+      0.22499999403953552
+    ]
+  },
+  "validation_calibration": {
+    "recommended_threshold": 0.4,
+    "sweep": [
+      {
+        "threshold": 0.4,
+        "coverage": 0.9921,
+        "accepted_accuracy": 0.936
+      },
+      {
+        "threshold": 0.5,
+        "coverage": 0.9815,
+        "accepted_accuracy": 0.9353
+      },
+      {
+        "threshold": 0.55,
+        "coverage": 0.9683,
+        "accepted_accuracy": 0.9399
+      },
+      {
+        "threshold": 0.6,
+        "coverage": 0.963,
+        "accepted_accuracy": 0.9396
+      },
+      {
+        "threshold": 0.65,
+        "coverage": 0.9418,
+        "accepted_accuracy": 0.9466
+      },
+      {
+        "threshold": 0.7,
+        "coverage": 0.9259,
+        "accepted_accuracy": 0.9543
+      },
+      {
+        "threshold": 0.75,
+        "coverage": 0.9127,
+        "accepted_accuracy": 0.9565
+      }
+    ]
+  },
+  "test_metrics": {
+    "accuracy": 0.9103,
+    "macro_f1": 0.8968,
+    "avg_inference_ms_per_image": 34.622,
+    "model_size_mb": 8.746,
+    "per_class": {
+      "cardboard": {
+        "precision": 0.9655,
+        "recall": 0.918,
+        "f1_score": 0.9412,
+        "support": 61
+      },
+      "glass": {
+        "precision": 0.9275,
+        "recall": 0.8533,
+        "f1_score": 0.8889,
+        "support": 75
+      },
+      "metal": {
+        "precision": 0.8551,
+        "recall": 0.9516,
+        "f1_score": 0.9008,
+        "support": 62
+      },
+      "paper": {
+        "precision": 0.9231,
+        "recall": 0.9438,
+        "f1_score": 0.9333,
+        "support": 89
+      },
+      "plastic": {
+        "precision": 0.9167,
+        "recall": 0.9167,
+        "f1_score": 0.9167,
+        "support": 72
+      },
+      "trash": {
+        "precision": 0.8,
+        "recall": 0.8,
+        "f1_score": 0.8,
+        "support": 20
+      }
+    },
+    "confusion_matrix": [
+      [
+        56,
+        0,
+        1,
+        4,
+        0,
+        0
+      ],
+      [
+        1,
+        64,
+        6,
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        2,
+        59,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        84,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        2,
+        1,
+        66,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        2,
+        16
+      ]
+    ]
+  },
+  "training_history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.0121,
+      "val_accuracy": 0.8042,
+      "val_macro_f1": 0.7039
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.4428,
+      "val_accuracy": 0.8651,
+      "val_macro_f1": 0.8384
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.2555,
+      "val_accuracy": 0.8995,
+      "val_macro_f1": 0.8875
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.1766,
+      "val_accuracy": 0.918,
+      "val_macro_f1": 0.9027
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.1148,
+      "val_accuracy": 0.918,
+      "val_macro_f1": 0.9101
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.0841,
+      "val_accuracy": 0.9206,
+      "val_macro_f1": 0.916
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.09,
+      "val_accuracy": 0.9127,
+      "val_macro_f1": 0.9002
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.0826,
+      "val_accuracy": 0.9312,
+      "val_macro_f1": 0.9205
+    }
+  ]
+}

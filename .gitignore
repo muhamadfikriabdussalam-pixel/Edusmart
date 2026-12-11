@@ -1,0 +1,76 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+admin_dashboard/.env
+admin_dashboard/.env.*
+!admin_dashboard/.env.example
+ai_service/.env
+ai_service/.env.*
+!ai_service/.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+key.properties
+
+# PHP / Composer
+backend/vendor/
+admin_dashboard/vendor/
+composer.phar
+*.log
+
+# Backend & Local Storage
+backend/storage/logs/*
+!backend/storage/logs/.gitkeep
+backend/storage/tmp/*
+!backend/storage/tmp/.gitkeep
+backend/storage/uploads/*
+!backend/storage/uploads/.gitkeep
+
+# Python / AI Service
+ai_service/.venv/
+ai_service/venv/
+ai_service/**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+ai_service/models/*.h5
+ai_service/models/*.keras
+ai_service/models/*.pt
+ai_service/models/*.pth
+ai_service/models/*.onnx
+ai_service/models/*.pkl
+ai_service/datasets/
+
+# Flutter / Dart / Android
+mobile_app/.dart_tool/
+mobile_app/.packages
+mobile_app/build/
+mobile_app/.flutter-plugins
+mobile_app/.flutter-plugins-dependencies
+mobile_app/.metadata
+mobile_app/android/.gradle/
+mobile_app/android/captures/
+mobile_app/android/gradlew
+mobile_app/android/gradlew.bat
+mobile_app/android/local.properties
+mobile_app/android/**/GeneratedPluginRegistrant.java
+mobile_app/ios/
+mobile_app/linux/
+mobile_app/macos/
+mobile_app/web/
+mobile_app/windows/
+
+# Word temp files & OS/IDE artifacts
+~$*.docx
+*.tmp
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.iml

@@ -1,0 +1,286 @@
+{
+  "benchmark_dataset": "Labeled Faces in the Wild (LFW via scikit-learn)",
+  "dataset_license": "Academic/Research Benchmark Dataset (non-student dummy subjects)",
+  "registered_subjects": 12,
+  "impostor_subjects": 8,
+  "gallery_images": 24,
+  "probe_images": 72,
+  "candidates": {
+    "facenet": {
+      "model": "facenet",
+      "model_version": "facenet-vggface2-inceptionresnetv1-v1",
+      "model_size_mb": 106.715,
+      "avg_latency_ms": 398.78,
+      "p95_latency_ms": 809.48,
+      "recommended_match_threshold": 0.6,
+      "recommended_uncertain_threshold": 0.5,
+      "best_operating_point": {
+        "threshold": 0.6,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tar": 1.0,
+        "far": 0.0,
+        "frr": 0.0
+      },
+      "threshold_sweep": [
+        {
+          "threshold": 0.2,
+          "accuracy": 0.7778,
+          "precision": 0.75,
+          "recall": 1.0,
+          "tar": 1.0,
+          "far": 0.6667,
+          "frr": 0.0
+        },
+        {
+          "threshold": 0.25,
+          "accuracy": 0.8056,
+          "precision": 0.7742,
+          "recall": 1.0,
+          "tar": 1.0,
+          "far": 0.5833,
+          "frr": 0.0
+        },
+        {
+          "threshold": 0.3,
+          "accuracy": 0.8333,
+          "precision": 0.8,
+          "recall": 1.0,
+          "tar": 1.0,
+          "far": 0.5,
+          "frr": 0.0
+        },
+        {
+          "threshold": 0.35,
+          "accuracy": 0.875,
+          "precision": 0.8421,
+          "recall": 1.0,
+          "tar": 1.0,
+          "far": 0.375,
+          "frr": 0.0
+        },
+        {
+          "threshold": 0.4,
+          "accuracy": 0.9167,
+          "precision": 0.8889,
+          "recall": 1.0,
+          "tar": 1.0,
+          "far": 0.25,
+          "frr": 0.0
+        },
+        {
+          "threshold": 0.45,
+          "accuracy": 0.9583,
+          "precision": 0.9412,
+          "recall": 1.0,
+          "tar": 1.0,
+          "far": 0.125,
+          "frr": 0.0
+        },
+        {
+          "threshold": 0.5,
+          "accuracy": 0.9583,
+          "precision": 0.9412,
+          "recall": 1.0,
+          "tar": 1.0,
+          "far": 0.125,
+          "frr": 0.0
+        },
+        {
+          "threshold": 0.55,
+          "accuracy": 0.9722,
+          "precision": 0.96,
+          "recall": 1.0,
+          "tar": 1.0,
+          "far": 0.0833,
+          "frr": 0.0
+        },
+        {
+          "threshold": 0.6,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tar": 1.0,
+          "far": 0.0,
+          "frr": 0.0
+        },
+        {
+          "threshold": 0.65,
+          "accuracy": 0.9722,
+          "precision": 1.0,
+          "recall": 0.9583,
+          "tar": 0.9583,
+          "far": 0.0,
+          "frr": 0.0417
+        },
+        {
+          "threshold": 0.7,
+          "accuracy": 0.9444,
+          "precision": 1.0,
+          "recall": 0.9167,
+          "tar": 0.9167,
+          "far": 0.0,
+          "frr": 0.0833
+        },
+        {
+          "threshold": 0.75,
+          "accuracy": 0.875,
+          "precision": 1.0,
+          "recall": 0.8125,
+          "tar": 0.8125,
+          "far": 0.0,
+          "frr": 0.1875
+        },
+        {
+          "threshold": 0.8,
+          "accuracy": 0.7361,
+          "precision": 1.0,
+          "recall": 0.6042,
+          "tar": 0.6042,
+          "far": 0.0,
+          "frr": 0.3958
+        }
+      ]
+    },
+    "arcface": {
+      "model": "arcface",
+      "model_version": "arcface-w600k-onnx-v1",
+      "model_size_mb": 12.985,
+      "avg_latency_ms": 39.9,
+      "p95_latency_ms": 91.54,
+      "recommended_match_threshold": 0.4,
+      "recommended_uncertain_threshold": 0.3,
+      "best_operating_point": {
+        "threshold": 0.4,
+        "accuracy": 0.75,
+        "precision": 0.8889,
+        "recall": 0.6667,
+        "tar": 0.6667,
+        "far": 0.0833,
+        "frr": 0.3333
+      },
+      "threshold_sweep": [
+        {
+          "threshold": 0.2,
+          "accuracy": 0.6944,
+          "precision": 0.6716,
+          "recall": 0.9375,
+          "tar": 0.9375,
+          "far": 0.7917,
+          "frr": 0.0625
+        },
+        {
+          "threshold": 0.25,
+          "accuracy": 0.7222,
+          "precision": 0.7031,
+          "recall": 0.9375,
+          "tar": 0.9375,
+          "far": 0.7083,
+          "frr": 0.0625
+        },
+        {
+          "threshold": 0.3,
+          "accuracy": 0.8056,
+          "precision": 0.7857,
+          "recall": 0.9167,
+          "tar": 0.9167,
+          "far": 0.4167,
+          "frr": 0.0833
+        },
+        {
+          "threshold": 0.35,
+          "accuracy": 0.7917,
+          "precision": 0.8163,
+          "recall": 0.8333,
+          "tar": 0.8333,
+          "far": 0.2917,
+          "frr": 0.1667
+        },
+        {
+          "threshold": 0.4,
+          "accuracy": 0.75,
+          "precision": 0.8889,
+          "recall": 0.6667,
+          "tar": 0.6667,
+          "far": 0.0833,
+          "frr": 0.3333
+        },
+        {
+          "threshold": 0.45,
+          "accuracy": 0.6667,
+          "precision": 0.96,
+          "recall": 0.5,
+          "tar": 0.5,
+          "far": 0.0,
+          "frr": 0.5
+        },
+        {
+          "threshold": 0.5,
+          "accuracy": 0.5694,
+          "precision": 1.0,
+          "recall": 0.3542,
+          "tar": 0.3542,
+          "far": 0.0,
+          "frr": 0.6458
+        },
+        {
+          "threshold": 0.55,
+          "accuracy": 0.4444,
+          "precision": 1.0,
+          "recall": 0.1667,
+          "tar": 0.1667,
+          "far": 0.0,
+          "frr": 0.8333
+        },
+        {
+          "threshold": 0.6,
+          "accuracy": 0.3889,
+          "precision": 1.0,
+          "recall": 0.0833,
+          "tar": 0.0833,
+          "far": 0.0,
+          "frr": 0.9167
+        },
+        {
+          "threshold": 0.65,
+          "accuracy": 0.3472,
+          "precision": 1.0,
+          "recall": 0.0208,
+          "tar": 0.0208,
+          "far": 0.0,
+          "frr": 0.9792
+        },
+        {
+          "threshold": 0.7,
+          "accuracy": 0.3333,
+          "precision": 0.0,
+          "recall": 0.0,
+          "tar": 0.0,
+          "far": 0.0,
+          "frr": 1.0
+        },
+        {
+          "threshold": 0.75,
+          "accuracy": 0.3333,
+          "precision": 0.0,
+          "recall": 0.0,
+          "tar": 0.0,
+          "far": 0.0,
+          "frr": 1.0
+        },
+        {
+          "threshold": 0.8,
+          "accuracy": 0.3333,
+          "precision": 0.0,
+          "recall": 0.0,
+          "tar": 0.0,
+          "far": 0.0,
+          "frr": 1.0
+        }
+      ]
+    }
+  },
+  "selected_model": "facenet",
+  "selection_rationale": "Model 'facenet' dipilih berdasarkan hasil uji aktual TAR, FAR, Accuracy, ukuran model, dan latency CPU."
+}
