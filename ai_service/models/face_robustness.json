@@ -1,0 +1,51 @@
+{
+  "pipeline": "YuNet (face_detection_yunet_2023mar.onnx) + FaceNet (facenet-vggface2-inceptionresnetv1-v1)",
+  "dataset": "LFW (12 registered, 8 impostor)",
+  "operating_threshold": 0.6,
+  "conditions": [
+    {
+      "condition": "baseline",
+      "probes_total": 72,
+      "face_detection_rate": 1.0,
+      "threshold": 0.6,
+      "accuracy": 1.0,
+      "tar": 1.0,
+      "far": 0.0,
+      "frr": 0.0,
+      "avg_e2e_ms": 124.02
+    },
+    {
+      "condition": "low_light_50pct",
+      "probes_total": 72,
+      "face_detection_rate": 1.0,
+      "threshold": 0.6,
+      "accuracy": 0.9722,
+      "tar": 0.9792,
+      "far": 0.0417,
+      "frr": 0.0208,
+      "avg_e2e_ms": 86.51
+    },
+    {
+      "condition": "high_exposure_plus45",
+      "probes_total": 72,
+      "face_detection_rate": 1.0,
+      "threshold": 0.6,
+      "accuracy": 0.9722,
+      "tar": 0.9583,
+      "far": 0.0,
+      "frr": 0.0417,
+      "avg_e2e_ms": 80.88
+    },
+    {
+      "condition": "mild_gaussian_blur",
+      "probes_total": 72,
+      "face_detection_rate": 1.0,
+      "threshold": 0.6,
+      "accuracy": 1.0,
+      "tar": 1.0,
+      "far": 0.0,
+      "frr": 0.0,
+      "avg_e2e_ms": 82.25
+    }
+  ]
+}

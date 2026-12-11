@@ -1,0 +1,116 @@
+{
+  "run_id": "24701eec",
+  "api_endpoints": {
+    "GET /health": {
+      "n": 5,
+      "min_ms": 602.24,
+      "avg_ms": 634.26,
+      "p95_ms": 656.02,
+      "max_ms": 660.29
+    },
+    "GET /classes": {
+      "n": 5,
+      "min_ms": 1780.09,
+      "avg_ms": 2086.74,
+      "p95_ms": 2846.15,
+      "max_ms": 3083.22
+    },
+    "GET /materials": {
+      "n": 5,
+      "min_ms": 1718.54,
+      "avg_ms": 1970.33,
+      "p95_ms": 2563.93,
+      "max_ms": 2737.95
+    },
+    "GET /assignments": {
+      "n": 5,
+      "min_ms": 1768.34,
+      "avg_ms": 1984.8,
+      "p95_ms": 2281.84,
+      "max_ms": 2288.77
+    },
+    "GET /admin/overview": {
+      "n": 5,
+      "min_ms": 2043.4,
+      "avg_ms": 2476.59,
+      "p95_ms": 3382.33,
+      "max_ms": 3578.71
+    },
+    "POST /auth/login": {
+      "n": 3,
+      "min_ms": 1831.87,
+      "avg_ms": 1854.76,
+      "p95_ms": 1880.9,
+      "max_ms": 1884.57
+    }
+  },
+  "admin_web_pages": {
+    "Admin /?page=dashboard": {
+      "n": 3,
+      "min_ms": 2047.06,
+      "avg_ms": 2062.65,
+      "p95_ms": 2082.7,
+      "max_ms": 2085.76
+    },
+    "Admin /?page=ai-monitoring": {
+      "n": 3,
+      "min_ms": 7789.7,
+      "avg_ms": 9643.66,
+      "p95_ms": 12230.96,
+      "max_ms": 12646.04
+    },
+    "Admin /?page=reports": {
+      "n": 3,
+      "min_ms": 3226.61,
+      "avg_ms": 3761.29,
+      "p95_ms": 4568.37,
+      "max_ms": 4703.31
+    }
+  },
+  "ai_endpoints": {
+    "POST /ecolens/analyze (MobileNetV2 + Storage)": {
+      "n": 3,
+      "min_ms": 2464.39,
+      "avg_ms": 2713.73,
+      "p95_ms": 3072.8,
+      "max_ms": 3131.4
+    },
+    "POST /attendance/.../recognize (YuNet+FaceNet)": {
+      "n": 2,
+      "min_ms": 2513.37,
+      "avg_ms": 2867.41,
+      "p95_ms": 3186.05,
+      "max_ms": 3221.45
+    },
+    "POST /assistant/.../messages (Live Gemini + pgvector)": {
+      "n": 2,
+      "min_ms": 7895.95,
+      "avg_ms": 8365.12,
+      "p95_ms": 8787.37,
+      "max_ms": 8834.28
+    }
+  },
+  "concurrency_test": {
+    "total_requests": 18,
+    "workers": 6,
+    "http_200_count": 18,
+    "error_count": 0,
+    "latency": {
+      "n": 18,
+      "min_ms": 3639.11,
+      "avg_ms": 11279.11,
+      "p95_ms": 13329.1,
+      "max_ms": 14798.82
+    }
+  },
+  "resource_footprint": {
+    "python_ai_service_rss_mb": 3.44,
+    "php_backend_rss_mb": 28.43,
+    "php_admin_web_rss_mb": 18.89,
+    "model_weights_mb": {
+      "ecolens_mobilenetv2.pt": 8.746,
+      "facenet_vggface2.pt": 106.715,
+      "face_detection_yunet_2023mar.onnx": 0.222
+    }
+  }
+}
